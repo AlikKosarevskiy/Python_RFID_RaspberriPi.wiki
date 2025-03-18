@@ -1,0 +1,1 @@
+It neends to go to MQTT for the stable.

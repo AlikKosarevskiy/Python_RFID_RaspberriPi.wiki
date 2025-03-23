@@ -1,3 +1,8 @@
+В Pico залит main.py
+нужно запустить mosquitto
+и запустить файл сервера server.py
+
+
 **# Welcome to the Python_RFID_RaspberriPi wiki!**
 1. Структурируй файлы (docs/, firmware/, hardware/).
 2. Оформи README.md – описание проекта.

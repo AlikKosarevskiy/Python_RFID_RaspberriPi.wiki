@@ -1,6 +1,6 @@
 В Pico залит main.py
 нужно запустить mosquitto
-и запустить файл сервера server.py
+и запустить файл сервера server.py на linux
 
 
 **# Welcome to the Python_RFID_RaspberriPi wiki!**

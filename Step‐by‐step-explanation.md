@@ -23,3 +23,5 @@ sudo systemctl restart mosquitto
 mosquitto_sub -h 0.0.0.0 -t "test/topic"
 mosquitto_pub -h 192.168.X.X -t "test/topic" -m "Hello, Network MQTT!"
 
+Теперь Mosquitto на RaspberryPi работает. Pico w отвечает и передает статус.
+Нужно запускать Python script on RasPI + Flask.

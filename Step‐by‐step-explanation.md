@@ -25,3 +25,21 @@ mosquitto_pub -h 192.168.X.X -t "test/topic" -m "Hello, Network MQTT!"
 
 Теперь Mosquitto на RaspberryPi работает. Pico w отвечает и передает статус.
 Нужно запускать Python script on RasPI + Flask.
+sudo apt update && sudo apt install python3-pip -y
+🔹 1. Установи pip
+
+Попробуй выполнить:
+
+sudo apt update && sudo apt install python3-pip -y
+
+После установки проверь, работает ли pip:
+
+pip3 --version
+
+🔹 2. Установи Flask
+
+После успешной установки pip, установи Flask:
+
+pip3 install flask
+
+Теперь снова запусти свой скрипт:

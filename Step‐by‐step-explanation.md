@@ -43,3 +43,9 @@ pip3 --version
 pip3 install flask
 
 Теперь снова запусти свой скрипт:
+
+nano 1.py
+sudo apt update && sudo apt install python3-pip -y
+sudo apt install python3-flask
+sudo apt install python3-flask-socketio
+sudo apt install python3-paho-mqtt -y

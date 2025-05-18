@@ -12,3 +12,6 @@ nmcli dev wifi list
 Чтобы проверить температуру процессора на Raspberry Pi в консоли, выполни следующую команду:
 
 vcgencmd measure_temp
+
+Проверим IP-адрес Raspberry Pi
+`hostname -I`

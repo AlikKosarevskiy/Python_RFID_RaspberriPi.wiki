@@ -11,6 +11,15 @@ sudo systemctl start mosquitto
 Чтобы Mosquitto автоматически запускался при загрузке системы, выполни:
 sudo systemctl enable mosquitto
 
+Проверить статус сервиса:
+sudo systemctl status mosquitto
+
+Отредактируй файл конфигурации (если нужно):
+sudo nano /etc/mosquitto/mosquitto.conf
+
+Перезапусти сервис:
+sudo systemctl restart mosquitto
+
 Test
 mosquitto_sub -h localhost -t "test/topic"
 mosquitto_pub -h localhost -t "test/topic" -m "Hello, MQTT!"

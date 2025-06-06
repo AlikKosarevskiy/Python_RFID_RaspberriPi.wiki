@@ -27,6 +27,10 @@ mosquitto_pub -h localhost -t "test/topic" -m "Hello, MQTT!"
 sudo nano /etc/mosquitto/mosquitto.conf
 listener 1883
 allow_anonymous true
+
+listener 8083
+protocol websockets
+
 sudo systemctl restart mosquitto
 
 mosquitto_sub -h 0.0.0.0 -t "test/topic"

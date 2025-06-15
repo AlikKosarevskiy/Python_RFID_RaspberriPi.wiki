@@ -24,21 +24,20 @@ Try these commands:
 
 Paste this into the sqlite3 rfid.db shell:
 
-``-- Table 1: Credits log``
-``CREATE TABLE credits_log (``
-    ``id INTEGER PRIMARY KEY AUTOINCREMENT,``
-    ``fob_id TEXT NOT NULL,``
-    ``datetime TEXT DEFAULT CURRENT_TIMESTAMP,``
-    ``function TEXT CHECK(function IN ('add', 'take')) NOT NULL,``
-    ``credits INTEGER NOT NULL``
-``);``
+-- Table 1: Credits log
+CREATE TABLE credits_log (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fob_id INTEGER NOT NULL,
+    datetime TEXT DEFAULT CURRENT_TIMESTAMP,
+    function TEXT CHECK(function IN ('add', 'take')) NOT NULL,
+    credits_rest INTEGER NOT NULL
+    attraction INTEGER NOT NULL
+);
 
 -- Table 2: Fob usage
 CREATE TABLE fob_usage (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    fob_id TEXT NOT NULL,
-    datetime TEXT DEFAULT CURRENT_TIMESTAMP,
-    attraction INTEGER NOT NULL
+    fob_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fob_number TEXT NOT NULL,
 );
 
 Type .quit to exit.

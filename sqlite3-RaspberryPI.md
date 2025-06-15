@@ -48,3 +48,11 @@ You can try inserting data like this:
 
 INSERT INTO credits_log (fob_id, function, credits) VALUES ('ABC123', 'add', 5);
 INSERT INTO fob_usage (fob_id, attraction) VALUES ('ABC123', 1);
+
+
+rfid@raspberrypi:~ $ sqlite3 --version
+3.40.1 2022-12-28 14:03:47 df5c253c0b3dd24916e4ec7cf77d3db5294cc9fd45ae7b9c5e82ad8197f3alt1
+rfid@raspberrypi:~ $ sqlite3 rfid.db
+SQLite version 3.40.1 2022-12-28 14:03:47
+Enter ".help" for usage hints.
+sqlite> 

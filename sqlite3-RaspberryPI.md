@@ -41,15 +41,17 @@ CREATE TABLE fob_usage (
 );
 
 
-CREATE TABLE fobs_credits (
 
-    fob_id INTEGER PRIMARY KEY AUTOINCREMENT,
+`CREATE TABLE fobs_credits (`
 
-    fob_number TEXT NOT NULL UNIQUE, -- например: '04A3C2F1'
+    `fob_id INTEGER PRIMARY KEY AUTOINCREMENT,`
 
-    credits INTEGER NOT NULL
+    `fob_number TEXT NOT NULL UNIQUE, -- например: '04A3C2F1'`
 
-);
+    `credits INTEGER NOT NULL`
+
+`);`
+
 
 Type .quit to exit.
 🧪 Example Insertion (for testing)

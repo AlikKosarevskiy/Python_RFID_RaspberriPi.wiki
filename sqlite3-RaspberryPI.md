@@ -40,6 +40,17 @@ CREATE TABLE fob_usage (
     fob_number TEXT NOT NULL,
 );
 
+
+CREATE TABLE fobs_credits (
+
+    fob_id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+    fob_number TEXT NOT NULL UNIQUE, -- например: '04A3C2F1'
+
+    credits INTEGER NOT NULL
+
+);
+
 Type .quit to exit.
 🧪 Example Insertion (for testing)
 
